@@ -32,7 +32,9 @@ Run the following from the project root:
 
 ## Usage
 
-The application starts an interactive console. Type `help` to list commands. The fleet is initialized with two cars of each type. Type names are case-insensitive, and rental length must be a whole number of at least one day.
+The application starts an interactive console. Type `help` to list commands. The fleet is initialized with 5 SEDANs, 2 SUVs and 3 VANs. Type names are case-insensitive, and rental length must be a whole number of at least one day.
+
+Reservations must start now or in the future. Availability is checked against the full rental period, so a car can be reserved again at the exact time an earlier reservation ends.
 
 | Command | Description |
 |---|---|
